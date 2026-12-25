@@ -17,7 +17,11 @@ Beto, 79 out of 100, sold: Fine. Check the packet tomorrow before I pay a cent. 
 # the photos and what if the packet is wrong; the answer deletes
 # the photos after filing and charges only on filing. Sold, 79.
 def entry_text() -> str:
-    """Return the exchange, checked against the 1000-char gate."""
+    """Hand back the shopkeeper exchange once it passes the gate.
+
+    Entry text must run from 1 through 1000 characters, encoded
+    as UTF-8, and lands in /output/entry.txt via main().
+    """
     assert ENTRY.strip(), "entry must not be blank"
     assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
     return ENTRY + "\n"
